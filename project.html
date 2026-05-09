@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project - NL2SQL | Xi Zhihao</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">Xi Zhihao</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="project.html" class="active">Project</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ===== 1. Project Overview ===== -->
+        <section id="overview" class="section">
+            <h2>Project Overview: NL2SQL</h2>
+            <div class="section-content">
+                <div class="project-intro">
+                    <h3>What is NL2SQL?</h3>
+                    <p>
+                        NL2SQL (Natural Language to SQL) is a system that translates natural language questions into executable SQL queries,
+                        allowing non-technical users to query databases without knowing SQL. Our project specifically targets
+                        <strong>Teamfight Tactics (TFT) gamers</strong> who want to ask questions about game data (kills, win rates, item stats, leaderboards)
+                        but lack technical expertise. You can try our live prototype at <a href="https://tft-app.hrsh.uk/" target="_blank" rel="noopener">tft-app.hrsh.uk</a>.
+                    </p>
+                </div>
+
+                <div class="project-goal">
+                    <h3>Project Goal</h3>
+                    <p>
+                        While NL2SQL is already a well-explored technical problem, a critical usability gap remains:
+                        <strong>most interfaces don't give non-technical users a way to validate their query</strong>.
+                        This makes users feel like they have less agency. Our goal is to build an NL2SQL system where users receive a
+                        <strong>natural language confirmation</strong> of what they requested &mdash; similar to rephrasing to validate
+                        that you understand what someone is saying &mdash; before the system executes the query.
+                    </p>
+                </div>
+
+                <div class="project-pov">
+                    <h3>Our Point of View (POV)</h3>
+                    <blockquote>
+                        "Non-technical gamers need a way to query game data using natural language, with a confirmation step that
+                        gives them agency and trust over the results."
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 2. Learning & Execution Process ===== -->
+        <section id="process" class="section alt-bg">
+            <h2>Learning &amp; Execution Process</h2>
+            <div class="section-content">
+                <div class="timeline">
+                    <!-- Milestone 1: Speed Dating -->
+                    <div class="milestone">
+                        <div class="milestone-marker"></div>
+                        <div class="milestone-content">
+                            <h3>Milestone 1: Speed Dating Validation</h3>
+                            <p class="milestone-date">Conducted with n=14 non-technical gamers</p>
+                            <p>
+                                We conducted 5-minute sessions with 14 gamers (casual to ranked players),
+                                showing two storyboards:
+                            </p>
+                            <ul>
+                                <li><strong>Storyboard A:</strong> Direct query &rarr; answer (no confirmation)</li>
+                                <li><strong>Storyboard B:</strong> AI gives natural language confirmation first &rarr; user confirms/corrects &rarr; answer</li>
+                            </ul>
+                            <p>We asked 10 targeted questions using Likert scales and open-ended responses.</p>
+                            <h4>Key Results:</h4>
+                            <ul>
+                                <li><strong>Confirmation builds confidence:</strong> Average 3.71/5; 71% rated 4 or 5</li>
+                                <li><strong>Stronger sense of agency:</strong> 71% said "Yes, a lot" or "Yes, somewhat"</li>
+                                <li><strong>Likelihood to use:</strong> 71% "Likely" or "Very likely"</li>
+                                <li><strong>Better than existing solutions:</strong> Average 3.43/5; 64% agreed</li>
+                            </ul>
+                            <h4>Qualitative Feedback:</h4>
+                            <blockquote>"Launch it soon."</blockquote>
+                            <blockquote>"Hope AI explanations can be more plain and easy to understand."</blockquote>
+                            <blockquote>"Speed up the query and allow checking friends' data."</blockquote>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 2: Prototype Design -->
+                    <div class="milestone">
+                        <div class="milestone-marker"></div>
+                        <div class="milestone-content">
+                            <h3>Milestone 2: Prototype Design</h3>
+                            <p>
+                                We designed the prototype guided by <strong>Nielsen's Usability Heuristics</strong> and
+                                <strong>Aspects of Usability</strong>:
+                            </p>
+
+                            <h4>Nielsen's Heuristics Applied:</h4>
+                            <div class="heuristic-grid">
+                                <div class="heuristic-card">
+                                    <h5>Consistency</h5>
+                                    <p>Internal, External, Metaphorical, Least Surprise</p>
+                                </div>
+                                <div class="heuristic-card">
+                                    <h5>Minimalism</h5>
+                                    <p>Clean, focused interface with no clutter</p>
+                                </div>
+                                <div class="heuristic-card">
+                                    <h5>Mapping</h5>
+                                    <p>Clear relationship between input and output</p>
+                                </div>
+                                <div class="heuristic-card">
+                                    <h5>Freedom</h5>
+                                    <p>Clear functions; flexibility for expert users and multi-language support</p>
+                                </div>
+                                <div class="heuristic-card">
+                                    <h5>Recognition</h5>
+                                    <p>Simple input/output box; minimal design</p>
+                                </div>
+                                <div class="heuristic-card">
+                                    <h5>Visibility</h5>
+                                    <p>Fun phrases while "thinking"; animation when results arrive</p>
+                                </div>
+                            </div>
+
+                            <h4>Usability Focus:</h4>
+                            <ul>
+                                <li><strong>Learnability:</strong> Simple clear instructions, consistent UI, no prior knowledge required</li>
+                                <li><strong>Efficiency:</strong> No slow tutorial; syntax option for power-users</li>
+                                <li><strong>Memorability:</strong> Syntax available; instructions are simple</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 3: Evaluation -->
+                    <div class="milestone">
+                        <div class="milestone-marker"></div>
+                        <div class="milestone-content">
+                            <h3>Milestone 3: Final Prototype Evaluation</h3>
+                            <p class="milestone-date">Participants: TFT players / classmates (n=8)</p>
+                            <p>
+                                We conducted a short prototype test where participants entered TFT prompts
+                                and inspected the confirmation step.
+                            </p>
+
+                            <h4>Example Task Prompts:</h4>
+                            <ul>
+                                <li>"Ask about a comp with Jhin, Mordekaiser, and Karma"</li>
+                                <li>"Ask about character with an item"</li>
+                                <li>"Ask whether a comp is strong"</li>
+                            </ul>
+
+                            <h4>Evaluation Questions &amp; Results:</h4>
+                            <div class="eval-results">
+                                <div class="eval-item">
+                                    <h5>"Did the system understand your question correctly?"</h5>
+                                    <p>12.5% Strongly Agreed; 62.5% Neutral</p>
+                                </div>
+                                <div class="eval-item">
+                                    <h5>"Was the 'I understood that to mean&hellip;' message clear?"</h5>
+                                    <p>50% Fairly Clear; 25% Not Clear at All</p>
+                                </div>
+                                <div class="eval-item">
+                                    <h5>"Would you trust the result after seeing this confirmation?"</h5>
+                                    <p>75% Fairly Trust; 0% Distrust</p>
+                                </div>
+                                <div class="eval-item">
+                                    <h5>"Could you tell if the system made a wrong assumption?"</h5>
+                                    <p>50% Able to Tell; 37.5% Easily Able to Tell</p>
+                                </div>
+                                <div class="eval-item">
+                                    <h5>"Did this make you feel more in control?"</h5>
+                                    <p>50% Moderately; 12.5% Very Much</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 3. My Responsibilities & Achievements ===== -->
+        <section id="responsibilities" class="section">
+            <h2>My Responsibilities &amp; Achievements</h2>
+            <div class="section-content">
+                <div class="responsibilities-grid">
+                    <div class="resp-card">
+                        <h3>Milestone 1: Speed Dating</h3>
+                        <p>
+                            I was responsible for the evaluation design during the speed dating phase.
+                            I designed the 10 targeted evaluation questions (Likert scales + open-ended) used in the 5-minute sessions
+                            with 14 gamers. I also participated in conducting the speed dating sessions and collecting participant responses.
+                        </p>
+                        <h4>Achievements:</h4>
+                        <ul>
+                            <li>Designed the evaluation question set that effectively measured confidence, agency, and usability perceptions</li>
+                            <li>Collected and organized response data from 14 participants</li>
+                            <li>Performed statistical analysis of Likert scale results (averages, distributions)</li>
+                        </ul>
+                    </div>
+
+                    <div class="resp-card">
+                        <h3>Milestone 2: Prototype</h3>
+                        <p>
+                            While the prototype was primarily developed by other team members,
+                            I contributed from an evaluation perspective by defining what metrics and interactions
+                            needed to be testable in the prototype. I ensured the confirmation step was implemented
+                            in a way that could be meaningfully evaluated in user testing.
+                        </p>
+                        <h4>Achievements:</h4>
+                        <ul>
+                            <li>Defined evaluation criteria for the prototype's confirmation feature</li>
+                            <li>Ensured the prototype supported the evaluation tasks and question flow</li>
+                        </ul>
+                    </div>
+
+                    <div class="resp-card">
+                        <h3>Milestone 3: Evaluation</h3>
+                        <p>
+                            I led the final prototype evaluation. I designed the evaluation methodology and task prompts,
+                            administered the testing sessions with 8 participants (TFT players / classmates),
+                            collected all survey responses, and performed the full data analysis.
+                        </p>
+                        <h4>Achievements:</h4>
+                        <ul>
+                            <li>Designed 6 evaluation questions covering understanding, clarity, trust, error detection, and control</li>
+                            <li>Created task prompts for participants to use during testing</li>
+                            <li>Collected and analyzed data from 8 participants</li>
+                            <li>Produced the evaluation result charts and key findings summary</li>
+                            <li>Identified that 75% trusted results after confirmation, 87.5% could detect errors, and 62.5% felt more in control</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 4. Personal Reflection ===== -->
+        <section id="reflection" class="section alt-bg">
+            <h2>Personal Reflection</h2>
+            <div class="section-content">
+                <div class="reflection-block">
+                    <h3>Knowledge Gained</h3>
+                    <p>
+                        Through this project, I gained deep understanding of HCI evaluation methodologies.
+                        I learned how to design effective evaluation questions using Likert scales, how to conduct
+                        speed dating sessions to validate design concepts before prototyping, and how to perform
+                        both quantitative data analysis (statistics, distributions) and qualitative analysis (open-ended feedback).
+                        I also learned how Nielsen's usability heuristics translate into concrete design decisions
+                        and how the concept of "agency" can be measured through user studies.
+                    </p>
+                </div>
+
+                <div class="reflection-block">
+                    <h3>Lessons Learned</h3>
+                    <p>
+                        A key lesson is that even a simple confirmation step can dramatically improve user trust &mdash;
+                        75% of our participants trusted the results after seeing the "I understood that to mean&hellip;" message.
+                        I also learned the importance of testing with real users early: our speed dating results (n=14) shaped
+                        the entire direction of our prototype and confirmed our POV before we invested in development.
+                        The mixed results on clarity (25% found the confirmation message unclear) taught me that
+                        good evaluation doesn't just confirm successes &mdash; it reveals where to improve.
+                    </p>
+                </div>
+
+                <div class="reflection-block">
+                    <h3>Challenges Encountered</h3>
+                    <p>
+                        One challenge was designing evaluation questions that were specific enough to produce actionable insights
+                        while remaining accessible to non-technical participants. I addressed this by iterating on question phrasing
+                        and using a mix of Likert scales and open-ended questions. Another challenge was the small sample size (n=8
+                        for final evaluation), which limits generalizability. Recruiting TFT players was difficult; we supplemented
+                        with classmates who had some familiarity with the game. The evaluation also revealed that 62.5% were neutral
+                        on whether the system understood them correctly, indicating the confirmation text needs clearer phrasing
+                        in future iterations.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 5. Video Paper Essay ===== -->
+        <section id="video-essay" class="section">
+            <h2>Video Paper Essay: The Good, the Bad, the Ethics</h2>
+            <div class="section-content">
+                <div class="essay-meta">
+                    <p><strong>Title:</strong> The Good, the Bad, the Ethics</p>
+                    <p><strong>Author:</strong> Xi Zhihao (SENG, HKUST)</p>
+                    <p><strong>Contact:</strong> zxiab@connect.ust.hk</p>
+                </div>
+
+                <div class="essay-block">
+                    <h3>Introduction</h3>
+                    <p>
+                        This video paper analyzes autonomous driving technology from three dimensions &mdash;
+                        <strong>advantages, drawbacks, and ethics</strong> &mdash; using the March 31, 2026 Wuhan incident as a case study,
+                        where multiple Apollo Go driverless taxis stalled simultaneously with no injuries reported.
+                    </p>
+                </div>
+
+                <div class="essay-block">
+                    <h3>How I Came Up with the Idea</h3>
+                    <p>
+                        The March 31, 2026 Apollo Go incident in Wuhan caught my attention because it perfectly illustrates
+                        the tension between technological promise and real-world usability failure. Multiple driverless taxis
+                        stalled simultaneously on roads and elevated highways, and passengers were left without information.
+                        This connected directly to what we learned in HCI class about user trust, visibility of system status,
+                        and the importance of giving users control during failures. I chose to analyze this from three perspectives
+                        (advantages, disadvantages, ethics) to provide a balanced view rather than just criticizing the technology.
+                    </p>
+                </div>
+
+                <div class="essay-block">
+                    <h3>Linking to HCI Knowledge</h3>
+                    <p>
+                        The video connects to several HCI concepts taught in class:
+                    </p>
+                    <ul>
+                        <li><strong>Visibility of system status (Nielsen's Heuristic 1):</strong> Passengers received no updates on the malfunction cause or rescue progress &mdash; a fundamental violation of this principle.</li>
+                        <li><strong>User control and freedom (Nielsen's Heuristic 3):</strong> Passengers' right to know and control was not guaranteed; they could only call the police themselves.</li>
+                        <li><strong>Error tolerance (Nielsen's Heuristic 5):</strong> The system's redundancy mechanisms failed to prevent the network-induced regional multi-vehicle shutdown, and no clear tiered emergency guidance was provided.</li>
+                        <li><strong>Inclusive design:</strong> Current emergency interaction designs lack accessibility features for vulnerable groups like the elderly.</li>
+                        <li><strong>Transparency and responsibility:</strong> Good HCI design should clearly display malfunction status, rescue progress, and responsible parties through multimodal methods (screens, voice, lights).</li>
+                    </ul>
+                </div>
+
+                <div class="essay-block">
+                    <h3>How I Made the Video</h3>
+                    <p>
+                        I wrote the script based on the three-perspective analysis structure. The voice narration was generated
+                        using the <strong>Airvoz AI</strong> text-to-speech tool, and I used <strong>Google Translate</strong> to assist
+                        with translation and linguistic refinement of the script. All visual materials were sourced from the
+                        <strong>Bilibili</strong> video sharing platform. The video walks through the positive aspects of autonomous driving,
+                        the usability and fault-tolerance failures exposed by the incident, the ethical issues of transparency and
+                        inclusive design, and concludes with the argument that human-centered HCI design is essential for safe autonomous vehicles.
+                    </p>
+                </div>
+
+                <div class="essay-block">
+                    <h3>Conclusion</h3>
+                    <p>
+                        Ultimately, the widespread adoption of autonomous driving requires not only advanced AI technology but also
+                        a human-centered HCI design as its core support. Technology exists to serve people, not for people to adapt to it.
+                        A truly safe autonomous vehicle is never the most intelligent one, but rather the one that always prioritizes
+                        human safety and dignity, ensuring users have clear information and reliable control.
+                    </p>
+                </div>
+
+                <div style="text-align:center; margin-top: 2rem;">
+                    <a href="https://www.youtube.com/watch?v=tcnRn7kiqWY" target="_blank" rel="noopener">Watch Video on YouTube &rarr;</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Xi Zhihao. Built for HCI Course Portfolio.</p>
+    </footer>
+</body>
+</html>
